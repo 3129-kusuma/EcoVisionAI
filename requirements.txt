@@ -1,0 +1,6 @@
+streamlit>=1.40
+tensorflow>=2.15,<2.19
+numpy
+pillow
+pandas
+plotly
